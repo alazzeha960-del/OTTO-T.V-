@@ -3,11 +3,12 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
-    <title>OTTO TV+ - تطبيق الترفيه الشامل</title>
-    <meta name="description" content="تطبيق OTTO TV+ - شاهد آلاف الأفلام والمسلسلات، القنوات المباشرة، القنوات الرياضية، وأكثر بجودة عالية ومجاناً!">
+    <title>Viv x Max TV - تطبيق الترفيه الشامل</title>
+    <meta name="description" content="تطبيق Viv x Max TV - شاهد آلاف الأفلام والمسلسلات، القنوات المباشرة، القنوات الرياضية، وأكثر بجودة عالية ومجاناً!">
     <meta name="theme-color" content="#1a0a2e">
     <meta name="google-site-verification" content="B9PzSvhOPMH-JjKxXcqI_1pjMRCQaNP5K1BBJPHEviA" />
-    <link rel="icon" href="https://c.top4top.io/p_36871b0m81.jpg">
+    <meta name="keywords" content="Viv x Max, Viv x Max TV, تطبيق Viv x Max, تحميل Viv x Max, Viv x Max TV APK">
+    <link rel="icon" href="https://b.top4top.io/p_3748hap5p1.jpg">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700;800;900&family=Cairo:wght@400;600;700;800;900&display=swap" rel="stylesheet">
@@ -236,19 +237,20 @@
             line-height: 1.9;
         }
 
-        /* App Preview - Dual Phones */
+        /* App Preview - Three Phones */
         .app-preview {
             position: relative;
-            max-width: 750px;
+            max-width: 950px;
             margin: 60px auto;
             display: flex;
             justify-content: center;
             align-items: center;
-            gap: 40px;
+            gap: 30px;
             min-height: 550px;
+            flex-wrap: wrap;
         }
 
-        @media (min-width: 769px) {
+        @media (min-width: 1024px) {
             .app-preview {
                 animation: floatPreview 4s ease-in-out infinite;
             }
@@ -271,7 +273,7 @@
             box-shadow:
                 0 60px 120px rgba(0, 0, 0, 0.7),
                 0 0 0 1px rgba(255, 255, 255, 0.1);
-            width: 320px;
+            width: 280px;
             transition: all 0.5s ease;
         }
 
@@ -283,19 +285,28 @@
         }
 
         .phone-mockup:first-child {
-            transform: rotate(-8deg);
+            transform: rotate(-5deg);
+        }
+
+        .phone-mockup:nth-child(2) {
+            transform: rotate(0deg);
+            z-index: 2;
         }
 
         .phone-mockup:last-child {
-            transform: rotate(8deg);
+            transform: rotate(5deg);
         }
 
         .phone-mockup:first-child:hover {
-            transform: rotate(-8deg) translateY(-10px) scale(1.03);
+            transform: rotate(-5deg) translateY(-10px) scale(1.03);
+        }
+
+        .phone-mockup:nth-child(2):hover {
+            transform: translateY(-10px) scale(1.03);
         }
 
         .phone-mockup:last-child:hover {
-            transform: rotate(8deg) translateY(-10px) scale(1.03);
+            transform: rotate(5deg) translateY(-10px) scale(1.03);
         }
 
         .phone-notch {
@@ -303,8 +314,8 @@
             top: 12px;
             left: 50%;
             transform: translateX(-50%);
-            width: 150px;
-            height: 28px;
+            width: 130px;
+            height: 25px;
             background: #000;
             border-radius: 0 0 20px 20px;
             z-index: 10;
@@ -344,24 +355,35 @@
             100% { transform: rotate(360deg); }
         }
 
+        @media (max-width: 900px) {
+            .app-preview {
+                gap: 20px;
+            }
+            .phone-mockup {
+                width: 240px;
+            }
+        }
+
         @media (max-width: 768px) {
             .app-preview {
                 flex-direction: column;
-                gap: 30px;
+                gap: 25px;
                 min-height: auto;
             }
 
             .phone-mockup {
-                width: 280px;
+                width: 270px;
             }
 
             .phone-mockup:first-child,
-            .phone-mockup:last-child {
+            .phone-mockup:last-child,
+            .phone-mockup:nth-child(2) {
                 transform: rotate(0deg);
             }
 
             .phone-mockup:first-child:hover,
-            .phone-mockup:last-child:hover {
+            .phone-mockup:last-child:hover,
+            .phone-mockup:nth-child(2):hover {
                 transform: translateY(-10px) scale(1.03);
             }
         }
@@ -595,7 +617,7 @@
             font-weight: 600;
         }
 
-        /* Features Section - Grid Style */
+        /* Features Section */
         .features-section {
             padding: 90px 20px;
             max-width: 1200px;
@@ -697,7 +719,6 @@
             opacity: 1;
         }
 
-        /* Gradient variations */
         .feature-card:nth-child(2)::before,
         .feature-card:nth-child(2) .feature-icon {
             background: var(--gradient-2);
@@ -870,7 +891,6 @@
             line-height: 1.8;
         }
 
-        /* Responsive */
         @media (max-width: 768px) {
             .hero h2 {
                 font-size: 2.2rem;
@@ -929,7 +949,6 @@
             }
         }
 
-        /* Scroll Animations */
         @keyframes fadeInUp {
             from {
                 opacity: 0;
@@ -973,9 +992,9 @@
     <header>
         <div class="header-content">
             <div class="logo-section">
-                <img src="https://c.top4top.io/p_36871b0m81.jpg" alt="OTTO TV+" class="app-icon">
+                <img src="https://i.top4top.io/p_37488mtzx1.jpg" alt="Viv x Max TV" class="app-icon">
                 <div class="logo-text">
-                    <h1>OTTO TV+</h1>
+                    <h1>Viv x Max TV</h1>
                     <p>عالمك الترفيهي الشامل</p>
                 </div>
             </div>
@@ -990,25 +1009,31 @@
         </div>
         <h2>
             استمتع بأفضل تجربة ترفيهية مع<br>
-            <span class="gradient-text">OTTO TV+</span>
+            <span class="gradient-text">Viv x Max TV</span>
         </h2>
         <p>
             تطبيقك الشامل لمشاهدة آلاف الأفلام والمسلسلات العربية والأجنبية، القنوات المباشرة، القنوات الرياضية بما فيها beIN Sports، وأكثر بجودة عالية وبدون إعلانات مزعجة!
         </p>
 
-        <!-- App Preview - Dual Phones -->
+        <!-- App Preview - Three Phones with new images -->
         <div class="app-preview">
             <div class="glow-effect"></div>
             <div class="phone-mockup">
                 <div class="phone-notch"></div>
                 <div class="phone-screen">
-                    <img src="https://d.top4top.io/p_36931mt9r1.jpg" alt="OTTO TV+ App">
+                    <img src="https://b.top4top.io/p_3748hap5p1.jpg" alt="Viv x Max TV App Screen 1">
                 </div>
             </div>
             <div class="phone-mockup">
                 <div class="phone-notch"></div>
                 <div class="phone-screen">
-                    <img src="https://c.top4top.io/p_3693rwr5u1.jpg" alt="OTTO TV+ App 2">
+                    <img src="https://c.top4top.io/p_3748tjjv71.jpg" alt="Viv x Max TV App Screen 2">
+                </div>
+            </div>
+            <div class="phone-mockup">
+                <div class="phone-notch"></div>
+                <div class="phone-screen">
+                    <img src="https://i.top4top.io/p_3748oizke1.jpg" alt="Viv x Max TV App Screen 3">
                 </div>
             </div>
         </div>
@@ -1035,14 +1060,14 @@
                 <i class="fas fa-download"></i>
             </div>
             <h3>اختر طريقة التحميل</h3>
-            <p>حمل التطبيق بالطريقة الأسهل بالنسبة لك</p>
+            <p>حمل تطبيق Viv x Max TV بالطريقة الأسهل بالنسبة لك</p>
         </div>
 
         <div class="sheet-options">
             <a href="https://t.me/bitmactv" class="sheet-option" target="_blank">
                 <i class="fab fa-telegram"></i>
                 <div class="sheet-option-content">
-                    <h4>التحميل عبر تيليجرام</h4>
+                                        <h4>التحميل عبر تيليجرام</h4>
                     <p>احصل على رابط التحميل من قناتنا الرسمية</p>
                 </div>
             </a>
@@ -1082,7 +1107,7 @@
     <!-- Features Section -->
     <section class="features-section">
         <div class="section-header">
-            <h3>مميزات <span class="gradient-text">OTTO TV+</span></h3>
+            <h3>مميزات <span class="gradient-text">Viv x Max TV</span></h3>
             <p>اكتشف كل ما يميز تطبيقنا ويجعله الخيار الأفضل لك</p>
         </div>
 
@@ -1170,12 +1195,12 @@
             <a href="#" class="social-link" target="_blank" aria-label="فيسبوك">
                 <i class="fab fa-facebook"></i>
             </a>
-            <a href="mailto:support@ottotv.com" class="social-link" aria-label="البريد الإلكتروني">
+            <a href="mailto:support@vivxmaxtv.com" class="social-link" aria-label="البريد الإلكتروني">
                 <i class="fas fa-envelope"></i>
             </a>
         </div>
         <p class="footer-text">
-            &copy; 2025 OTTO TV+. جميع الحقوق محفوظة<br>
+            &copy; 2025 Viv x Max TV. جميع الحقوق محفوظة<br>
             تطبيق للترفيه والمشاهدة المجانية
         </p>
     </footer>
@@ -1261,4 +1286,3 @@
     </script>
 </body>
 </html>
-
